@@ -121,7 +121,7 @@ learning journey without pressure or interruption.
 **Sobia Khalid**
 [GitHub](https://github.com/Sobia-khalid770) • [LinkedIn](https://www.linkedin.com/in/sobia-khalid-a276303a5)
 
-**Areesha Noor**
+**Areesha Noor** (https://github.com/areesha-noor-2007)
 
 ---
 
